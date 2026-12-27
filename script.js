@@ -140,13 +140,14 @@ function applyLang(lang) {
     const key = el.getAttribute("data-i18n-placeholder");
     if (i18n[lang][key]) el.setAttribute("placeholder", i18n[lang][key]);
   });
-  document.getElementById("langToggle").textContent = lang === "es" ? "EN" : "ES";
+  document.querySelectorAll(".lang-option").forEach(btn => {
+    btn.classList.toggle("active", btn.getAttribute("data-lang-btn") === lang);
+  });
   localStorage.setItem("nexora-lang", lang);
 }
 
-document.getElementById("langToggle").addEventListener("click", () => {
-  const current = document.documentElement.getAttribute("data-lang");
-  applyLang(current === "es" ? "en" : "es");
+document.querySelectorAll(".lang-option").forEach(btn => {
+  btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang-btn")));
 });
 
 document.getElementById("burger").addEventListener("click", () => {

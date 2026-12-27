@@ -19,7 +19,10 @@
       <a href="#contact" data-i18n="nav.contact">Contacto</a>
     </nav>
     <div class="nav-actions">
-      <button class="lang-toggle" id="langToggle">EN</button>
+      <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+        <button type="button" class="lang-option" data-lang-btn="es">ES</button>
+        <button type="button" class="lang-option" data-lang-btn="en">EN</button>
+      </div>
       <button class="burger" id="burger" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
@@ -34,10 +37,15 @@
     <div class="shape shape-cube shape-1"></div>
     <div class="shape shape-rect shape-2"></div>
     <div class="shape shape-cube shape-3"></div>
-    <div class="container hero-content">
-      <h1 data-i18n="hero.title">Un grupo empresarial construido para crecer contigo</h1>
-      <p data-i18n="hero.subtitle">Integramos productos y servicios a través de una red estratégica de compañías, pensada para resolver necesidades reales con soluciones manejables y soporte continuo.</p>
-      <a href="#contact" class="btn-primary" data-i18n="hero.cta">Hablemos de tu proyecto</a>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1 data-i18n="hero.title">Un grupo empresarial construido para crecer contigo</h1>
+        <p data-i18n="hero.subtitle">Integramos productos y servicios a través de una red estratégica de compañías, pensada para resolver necesidades reales con soluciones manejables y soporte continuo.</p>
+        <a href="#contact" class="btn-primary" data-i18n="hero.cta">Hablemos de tu proyecto</a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/illustration-hero.svg" alt="" width="480" height="480">
+      </div>
     </div>
   </section>
 
@@ -56,8 +64,7 @@
       </div>
       <div class="col-visual">
         <div class="visual-card">
-          <div class="shape shape-cube mini"></div>
-          <div class="shape shape-rect mini accent"></div>
+          <img src="assets/illustration-about.svg" alt="" width="400" height="320">
         </div>
       </div>
     </div>
@@ -98,8 +105,7 @@
     <div class="container two-col reverse">
       <div class="col-visual">
         <div class="visual-card alt">
-          <div class="shape shape-rect mini"></div>
-          <div class="shape shape-cube mini accent"></div>
+          <img src="assets/illustration-philosophy.svg" alt="" width="400" height="320">
         </div>
       </div>
       <div class="col-text">
@@ -144,27 +150,27 @@
       <h2 data-i18n="divisions.title">Cinco áreas, una sola visión</h2>
       <div class="division-grid">
         <div class="division-card">
-          <div class="division-icon shape-cube"></div>
+          <img class="division-icon" src="assets/icon-security.svg" alt="" width="36" height="36">
           <h3 data-i18n="divisions.d1.title">Seguridad</h3>
           <p data-i18n="divisions.d1.body">Protección física y gestión de riesgos para personas, instalaciones y operaciones.</p>
         </div>
         <div class="division-card">
-          <div class="division-icon shape-rect"></div>
+          <img class="division-icon" src="assets/icon-logistics.svg" alt="" width="36" height="36">
           <h3 data-i18n="divisions.d2.title">Logística</h3>
           <p data-i18n="divisions.d2.body">Movimiento y almacenamiento eficiente de mercancías en toda la cadena de suministro.</p>
         </div>
         <div class="division-card">
-          <div class="division-icon shape-cube"></div>
+          <img class="division-icon" src="assets/icon-technology.svg" alt="" width="36" height="36">
           <h3 data-i18n="divisions.d3.title">Tecnología</h3>
           <p data-i18n="divisions.d3.body">Soluciones digitales e infraestructura para operaciones más inteligentes.</p>
         </div>
         <div class="division-card">
-          <div class="division-icon shape-rect"></div>
+          <img class="division-icon" src="assets/icon-manufacturing.svg" alt="" width="36" height="36">
           <h3 data-i18n="divisions.d4.title">Manufactura</h3>
           <p data-i18n="divisions.d4.body">Producción especializada bajo estrictos estándares de calidad.</p>
         </div>
         <div class="division-card">
-          <div class="division-icon shape-cube"></div>
+          <img class="division-icon" src="assets/icon-solutions.svg" alt="" width="36" height="36">
           <h3 data-i18n="divisions.d5.title">Soluciones</h3>
           <p data-i18n="divisions.d5.body">Consultoría y proyectos a la medida para necesidades que no entran en una sola categoría.</p>
         </div>
