@@ -15,7 +15,7 @@ const i18n = {
     "hero.cta": "Hablemos de tu proyecto",
     "about.eyebrow": "Quiénes Somos",
     "about.title": "Un aliado estratégico, no solo un proveedor",
-    "about.body": "Bexora Group nació de la idea de que las empresas no necesitan más proveedores, necesitan un aliado capaz de entender su operación y acompañarla en cada etapa. Articulamos un ecosistema de compañías especializadas bajo una misma visión, para que cada cliente reciba soluciones coordinadas en lugar de piezas sueltas.",
+    "about.body": "Nexora Group nació de la idea de que las empresas no necesitan más proveedores, necesitan un aliado capaz de entender su operación y acompañarla en cada etapa. Articulamos un ecosistema de compañías especializadas bajo una misma visión, para que cada cliente reciba soluciones coordinadas en lugar de piezas sueltas.",
     "about.stat1": "Divisiones especializadas",
     "about.stat2": "Años de operación combinada",
     "about.stat3": "Soporte continuo",
@@ -68,7 +68,7 @@ const i18n = {
     "footer.address": "Av. Reforma 1234, Ciudad de México, México",
     "footer.rights": "Todos los derechos reservados.",
 
-    "sec.hero.eyebrow": "Bexora Seguridad",
+    "sec.hero.eyebrow": "Nexora Seguridad",
     "sec.hero.title": "Protección inteligente para operaciones que no pueden detenerse",
     "sec.hero.subtitle": "Diseñamos esquemas de seguridad física y electrónica adaptados a tu operación, con procesos claros y acompañamiento constante.",
     "sec.hero.cta": "Solicitar diagnóstico",
@@ -109,7 +109,7 @@ const i18n = {
     "sec.contact.title": "Hablemos de la seguridad de tu operación",
     "sec.contact.body": "Cuéntanos tu situación actual y te contactamos con un especialista de la división.",
 
-    "log.hero.eyebrow": "Bexora Logística",
+    "log.hero.eyebrow": "Nexora Logística",
     "log.hero.title": "Coordinación estratégica para el movimiento de tu operación",
     "log.hero.subtitle": "Gestionamos el almacenaje, transporte y trazabilidad de tu mercancía con una red coordinada de principio a fin.",
     "log.hero.cta": "Solicitar cotización",
@@ -150,7 +150,7 @@ const i18n = {
     "log.contact.title": "Hablemos de tu cadena logística",
     "log.contact.body": "Cuéntanos tu operación y te contactamos con un especialista de la división.",
 
-    "tech.hero.eyebrow": "Bexora Tecnología",
+    "tech.hero.eyebrow": "Nexora Tecnología",
     "tech.hero.title": "Infraestructura digital para operaciones más inteligentes",
     "tech.hero.subtitle": "Desarrollamos software, plataformas e infraestructura a la medida de tu operación.",
     "tech.hero.cta": "Agendar llamada",
@@ -191,7 +191,7 @@ const i18n = {
     "tech.contact.title": "Hablemos de tu próximo proyecto tecnológico",
     "tech.contact.body": "Cuéntanos tu necesidad y te contactamos con un especialista de la división.",
 
-    "mfg.hero.eyebrow": "Bexora Manufactura",
+    "mfg.hero.eyebrow": "Nexora Manufactura",
     "mfg.hero.title": "Producción especializada bajo estrictos estándares de calidad",
     "mfg.hero.subtitle": "Convertimos tus requerimientos en procesos de producción estructurados y consistentes.",
     "mfg.hero.cta": "Solicitar propuesta",
@@ -232,7 +232,7 @@ const i18n = {
     "mfg.contact.title": "Hablemos de tu próximo lote de producción",
     "mfg.contact.body": "Cuéntanos tu proyecto y te contactamos con un especialista de la división.",
 
-    "sol.hero.eyebrow": "Bexora Soluciones",
+    "sol.hero.eyebrow": "Nexora Soluciones",
     "sol.hero.title": "Para lo que no entra en una sola categoría",
     "sol.hero.subtitle": "Coordinamos proyectos especiales que combinan varias de nuestras divisiones en un solo esfuerzo.",
     "sol.hero.cta": "Platiquemos tu proyecto",
@@ -244,7 +244,7 @@ const i18n = {
     "sol.problem.li4": "Requerimientos muy específicos de la industria",
     "sol.proposal.eyebrow": "Nuestra Propuesta",
     "sol.proposal.title": "Coordinación a la medida de cada proyecto",
-    "sol.proposal.body": "Articulamos las divisiones necesarias de Bexora Group para dar respuesta a necesidades que no entran en una categoría fija.",
+    "sol.proposal.body": "Articulamos las divisiones necesarias de Nexora Group para dar respuesta a necesidades que no entran en una categoría fija.",
     "sol.proposal.step1.title": "Análisis",
     "sol.proposal.step1.body": "Entendemos el alcance real y los requerimientos del proyecto.",
     "sol.proposal.step2.title": "Identificación",
@@ -279,12 +279,17 @@ const i18n = {
     "nav.philosophy": "Philosophy",
     "nav.divisions": "Divisions",
     "nav.contact": "Contact",
+    "nav.divisions.security": "Security",
+    "nav.divisions.logistics": "Logistics",
+    "nav.divisions.technology": "Technology",
+    "nav.divisions.manufacturing": "Manufacturing",
+    "nav.divisions.solutions": "Solutions",
     "hero.title": "A business group built to grow with you",
     "hero.subtitle": "We bring products and services together through a strategic network of companies, designed to solve real needs with manageable solutions and ongoing support.",
     "hero.cta": "Let's talk about your project",
     "about.eyebrow": "About Us",
     "about.title": "A strategic ally, not just a vendor",
-    "about.body": "Bexora Group was born from the idea that companies don't need more vendors — they need an ally capable of understanding their operation and supporting it at every stage. We coordinate an ecosystem of specialized companies under one shared vision, so every client gets coordinated solutions instead of disconnected pieces.",
+    "about.body": "Nexora Group was born from the idea that companies don't need more vendors — they need an ally capable of understanding their operation and supporting it at every stage. We coordinate an ecosystem of specialized companies under one shared vision, so every client gets coordinated solutions instead of disconnected pieces.",
     "about.stat1": "Specialized divisions",
     "about.stat2": "Years of combined operation",
     "about.stat3": "Ongoing support",
@@ -337,7 +342,7 @@ const i18n = {
     "footer.address": "1234 Reforma Ave, Mexico City, Mexico",
     "footer.rights": "All rights reserved.",
 
-    "sec.hero.eyebrow": "Bexora Security",
+    "sec.hero.eyebrow": "Nexora Security",
     "sec.hero.title": "Smart protection for operations that can't afford to stop",
     "sec.hero.subtitle": "We design physical and electronic security schemes tailored to your operation, with clear processes and ongoing support.",
     "sec.hero.cta": "Request an assessment",
@@ -378,7 +383,7 @@ const i18n = {
     "sec.contact.title": "Let's talk about your operation's security",
     "sec.contact.body": "Tell us about your current situation and we'll connect you with a division specialist.",
 
-    "log.hero.eyebrow": "Bexora Logistics",
+    "log.hero.eyebrow": "Nexora Logistics",
     "log.hero.title": "Strategic coordination for the movement of your operation",
     "log.hero.subtitle": "We manage storage, transportation, and traceability of your goods through a coordinated network end to end.",
     "log.hero.cta": "Request a quote",
@@ -419,7 +424,7 @@ const i18n = {
     "log.contact.title": "Let's talk about your supply chain",
     "log.contact.body": "Tell us about your operation and we'll connect you with a division specialist.",
 
-    "tech.hero.eyebrow": "Bexora Technology",
+    "tech.hero.eyebrow": "Nexora Technology",
     "tech.hero.title": "Digital infrastructure for smarter operations",
     "tech.hero.subtitle": "We build software, platforms, and infrastructure tailored to your operation.",
     "tech.hero.cta": "Book a call",
@@ -460,7 +465,7 @@ const i18n = {
     "tech.contact.title": "Let's talk about your next tech project",
     "tech.contact.body": "Tell us what you need and we'll connect you with a division specialist.",
 
-    "mfg.hero.eyebrow": "Bexora Manufacturing",
+    "mfg.hero.eyebrow": "Nexora Manufacturing",
     "mfg.hero.title": "Specialized production under strict quality standards",
     "mfg.hero.subtitle": "We turn your requirements into structured, consistent production processes.",
     "mfg.hero.cta": "Request a proposal",
@@ -501,7 +506,7 @@ const i18n = {
     "mfg.contact.title": "Let's talk about your next production run",
     "mfg.contact.body": "Tell us about your project and we'll connect you with a division specialist.",
 
-    "sol.hero.eyebrow": "Bexora Solutions",
+    "sol.hero.eyebrow": "Nexora Solutions",
     "sol.hero.title": "For what doesn't fit a single category",
     "sol.hero.subtitle": "We coordinate special projects that combine several of our divisions into one effort.",
     "sol.hero.cta": "Let's talk about your project",
@@ -513,7 +518,7 @@ const i18n = {
     "sol.problem.li4": "Highly specific industry requirements",
     "sol.proposal.eyebrow": "Our Approach",
     "sol.proposal.title": "Coordination tailored to each project",
-    "sol.proposal.body": "We bring together the Bexora Group divisions needed to respond to needs that don't fit a fixed category.",
+    "sol.proposal.body": "We bring together the Nexora Group divisions needed to respond to needs that don't fit a fixed category.",
     "sol.proposal.step1.title": "Analysis",
     "sol.proposal.step1.body": "We understand the real scope and requirements of the project.",
     "sol.proposal.step2.title": "Identification",
@@ -558,7 +563,7 @@ function applyLang(lang) {
   document.querySelectorAll(".lang-option").forEach(btn => {
     btn.classList.toggle("active", btn.getAttribute("data-lang-btn") === lang);
   });
-  localStorage.setItem("bexora-lang", lang);
+  localStorage.setItem("nexora-lang", lang);
 }
 
 document.querySelectorAll(".lang-option").forEach(btn => {
@@ -577,5 +582,5 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const savedLang = localStorage.getItem("bexora-lang") || "es";
+const savedLang = localStorage.getItem("nexora-lang") || "es";
 applyLang(savedLang);
